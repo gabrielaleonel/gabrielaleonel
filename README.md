@@ -1,104 +1,169 @@
+<!-- ===================== BANNER ===================== -->
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Gabriela Oliveira banner" width="100%" />
+</p>
 
-<div align="center">
+<!-- ===================== TYPING ANIMATION ===================== -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B794F6&center=true&vCenter=true&width=520&lines=Software+Engineering+Student;AWS+Certified+Cloud+Practitioner;DevSecOps+%7C+Cybersecurity+%7C+Cloud" alt="Typing SVG" />
+  </a>
+</p>
 
+<!-- ===================== QUICK INFO PILLS ===================== -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Engineering-Anhanguera-b794f6?style=flat-square&labelColor=2d1b4e" />
+  <img src="https://img.shields.io/badge/Library%20Science-Graduate-f0a6ca?style=flat-square&labelColor=2d1b4e" />
+  <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Security-b794f6?style=flat-square&labelColor=2d1b4e" />
+  <img src="https://img.shields.io/badge/Based%20in-S%C3%A3o%20Paulo%2C%20BR-f0a6ca?style=flat-square&labelColor=2d1b4e" />
+</p>
 
-# 🔮 GABRIELA LEONEL
-<div align="center">
-<img src="https://media.tenor.com/3bTxZ4HdrysAAAAd/pixels-neon.gif" width="480" alt="coding gif"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B59B6&center=true&vCenter=true&width=500&lines=Engenheira+de+Software;DevSecOps+%7C+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Desenvolvimento+%7C+Cloud+%7C+Suporte)](https://git.io/typing-svg)
-</div>
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7B2FBE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriela-oliveira-189384399/)
-[![GitHub](https://img.shields.io/badge/GitHub-4A1A7B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrielaleonel)
-[![Email](https://img.shields.io/badge/Email-6C3483?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonismo097@gmail.com)
-
-
-</div>
+<!-- ===================== CONTACT BUTTONS ===================== -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriela-oliveira-189384399/">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:leonismo097@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.credly.com/users/gabriela-oliveira.c0928105/badges">
+    <img src="https://img.shields.io/badge/Credly-000000?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
+</p>
 
 ---
+
+## 👋 Hey there! I'm Gabriela
+
+<table>
+  <tr>
+    <td width="65%" valign="top">
+
+**Software Engineering Student · Cloud & Cybersecurity enthusiast**
+
+I'm studying **Software Engineering** at Anhanguera and I hold a **Bachelor's degree in Library Science** — a background that taught me how to organize, structure and make information accessible (which turns out to be very useful in tech! 📚➡️💻).
+
+I have hands-on experience in **technical support**, hardware/software troubleshooting, **ERP/Educational systems with GeneXus & WorkWithPlus**, data modeling, testing and documentation.
+
+Today my focus is on **Cloud Computing**, **Cybersecurity** and **DevSecOps**. I'm an **AWS Certified Cloud Practitioner** 🏅
+
+🌱 Always learning, one commit at a time.
+
+  </td>
+    <td width="35%" align="center">
+      <img src="./assets/about.jpg" alt="pixel laptop" width="220" />
+    </td>
+  </tr>
+</table>
 
 ```bash
-Nome    : Gabriela Leonel
-Local   : São Paulo, SP — Brasil
-Curso   : Engenharia de Software @ Anhanguera (2025–2029) Fundamentos de nuvem 1 e 2 @ Escola da Nuvem
-Foco    : TI | DevSecOps | Segurança da Informação | Cloud | Dev
-Status  : estudando... sempre 🔮
+name     : Gabriela Leonel
+location : São Paulo, SP — Brazil
+focus    : Cloud | DevSecOps | Information Security | Development
+status   : studying... always 🔮
 ```
 
-Estudante de **Engenharia de Software**, formada em **Biblioteconomia**, com estudos em **ADS** e **Cibersegurança**. Experiência em suporte técnico, diagnóstico de hardware/software, sistemas ERP/Educacional com **GeneXus** e **WorkWithPlus**, modelagem de dados, testes e documentação.
+---
+
+## 🎓 Education
+
+| | Course | Status |
+|---|---|---|
+| 💻 | **Software Engineering** — Anhanguera (2025–2029) | ![In progress](https://img.shields.io/badge/In%20progress-b794f6?style=flat-square) |
+| 📚 | **Bachelor's in Library Science** | ![Completed](https://img.shields.io/badge/Completed-f0a6ca?style=flat-square) |
 
 ---
 
-## 🛠️ Stack & Conhecimentos
+## 🏅 Certifications & Courses
 
-**Linguagens & Dev**
+<p align="center">
+  <a href="https://www.credly.com/users/gabriela-oliveira.c0928105/badges">
+    <img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-ff9900?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=232f3e" />
+  </a>
+  <a href="https://www.credly.com/users/gabriela-oliveira.c0928105/badges">
+    <img src="https://img.shields.io/badge/AWS%20re%2FStart-Graduate-ff9900?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=232f3e" />
+  </a>
+</p>
 
-![Java](https://img.shields.io/badge/Java-2D0A4E?style=flat-square&logo=openjdk&logoColor=C77DFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-2D0A4E?style=flat-square&logo=javascript&logoColor=C77DFF)
-![Python](https://img.shields.io/badge/Python-2D0A4E?style=flat-square&logo=python&logoColor=C77DFF)
-![SQL](https://img.shields.io/badge/SQL-2D0A4E?style=flat-square&logo=mysql&logoColor=C77DFF)
-![HTML5](https://img.shields.io/badge/HTML5-2D0A4E?style=flat-square&logo=html5&logoColor=C77DFF)
-![CSS3](https://img.shields.io/badge/CSS3-2D0A4E?style=flat-square&logo=css3&logoColor=C77DFF)
-
-**Sistemas & Infraestrutura**
-
-![Windows](https://img.shields.io/badge/Windows-3D1A6B?style=flat-square&logo=windows&logoColor=C77DFF)
-![Linux](https://img.shields.io/badge/Linux-3D1A6B?style=flat-square&logo=linux&logoColor=C77DFF)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-3D1A6B?style=flat-square&logo=microsoft&logoColor=C77DFF)
-![Cloud](https://img.shields.io/badge/Cloud_Computing-3D1A6B?style=flat-square&logo=icloud&logoColor=C77DFF)
-
-**Segurança & DevSecOps**
-
-![Cybersecurity](https://img.shields.io/badge/Cibersegurança-4A1A7B?style=flat-square&logo=hackthebox&logoColor=C77DFF)
-![DevSecOps](https://img.shields.io/badge/DevSecOps-4A1A7B?style=flat-square&logo=dependabot&logoColor=C77DFF)
-![GRC](https://img.shields.io/badge/GRC-4A1A7B?style=flat-square&logo=shieldsdotio&logoColor=C77DFF)
-![Redes](https://img.shields.io/badge/TCP/IP_•_DNS_•_DHCP-4A1A7B?style=flat-square&logo=cisco&logoColor=C77DFF)
+- ☁️ **AWS Certified Cloud Practitioner** — Amazon Web Services
+- ☁️ **AWS re/Start Graduate · Cloud Fundamentals 1 & 2** — Escola da Nuvem
+- 🔐 **Cybersecurity** — Santander Bootcamp
+- 🛡️ **Cybersecurity Training — Hackers do Bem / RNP**
+  - ✅ Leveling · ✅ Basic · ✅ Fundamental · ✅ Specialization: **DevOps / DevSecOps**
+  - `Networking` `Windows` `Linux` `Cloud Security` `Cryptography` `GRC` `Threats & Vulnerabilities` `Secure Development` `Incident Response`
 
 ---
 
+## 🛠️ Tech Stack
 
-## 🏅 Certificações
+### 💻 Languages & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,mysql,html,css&theme=dark" />
+</p>
 
-### 🛡️ Hackers do Bem — Formação em Cibersegurança / RNP
-`Set/2025 — em andamento`
+### ☁️ Cloud, Systems & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,linux,windows,bash,git,github,vscode&theme=dark" />
+</p>
 
-**Níveis concluídos:**
-- ✅ Nivelamento
-- ✅ Básico
-- ✅ Fundamental
-- ✅ Especialização: **DevOps / DevSecOps**
+<p>
+  <img src="https://img.shields.io/badge/GeneXus-2d1b4e?style=flat-square" />
+  <img src="https://img.shields.io/badge/WorkWithPlus-2d1b4e?style=flat-square" />
+  <img src="https://img.shields.io/badge/Microsoft%20365-2d1b4e?style=flat-square&logo=microsoft&logoColor=b794f6" />
+  <img src="https://img.shields.io/badge/DevSecOps-2d1b4e?style=flat-square&logo=dependabot&logoColor=b794f6" />
+  <img src="https://img.shields.io/badge/GRC-2d1b4e?style=flat-square&logo=shieldsdotio&logoColor=b794f6" />
+  <img src="https://img.shields.io/badge/TCP%2FIP%20%E2%80%A2%20DNS%20%E2%80%A2%20DHCP-2d1b4e?style=flat-square&logo=cisco&logoColor=b794f6" />
+</p>
 
-**Conhecimentos adquiridos:**
-`Redes` `Windows` `Linux` `Cloud Security` `Criptografia` `GRC` `Ameaças & Vulnerabilidades` `Desenvolvimento Seguro` `Resposta a Incidentes`
+---
+
+## 🌌 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔮 <a href="https://github.com/gabrielaleonel/Controle-de-validade">Expiration Control</a></h3>
+      <p>An app for homemakers and small grocery stores to register products and keep track of their expiration dates.</p>
+      <img src="https://img.shields.io/badge/TypeScript-2d1b4e?style=flat-square&logo=typescript&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/Python-2d1b4e?style=flat-square&logo=python&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/CSS-2d1b4e?style=flat-square&logo=css3&logoColor=b794f6" />
+      <br/><br/>
+      <a href="https://github.com/gabrielaleonel/Controle-de-validade"><img src="https://img.shields.io/badge/View%20repository-b794f6?style=for-the-badge" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔮 <a href="https://github.com/gabrielaleonel/Quadrantes">Quadrantes</a></h3>
+      <p>A web page about Brazilian coins.</p>
+      <img src="https://img.shields.io/badge/JavaScript-2d1b4e?style=flat-square&logo=javascript&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/HTML-2d1b4e?style=flat-square&logo=html5&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/CSS-2d1b4e?style=flat-square&logo=css3&logoColor=b794f6" />
+      <br/><br/>
+      <a href="https://github.com/gabrielaleonel/Quadrantes"><img src="https://img.shields.io/badge/View%20repository-b794f6?style=for-the-badge" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧠 Soft Skills
+
+> `Organization` · `Proactivity` · `Clear Communication` · `Continuous Learning` · `Problem Analysis` · `Attention to Detail` · `Documentation` · `Teamwork`
+
+🇧🇷 Portuguese — Native &nbsp;&nbsp;|&nbsp;&nbsp; 🇺🇸 English — Intermediate
 
 ---
 
 ## 📊 GitHub Stats
- 
-![Streak](https://streak-stats.demolab.com?user=gabrielaleonel&theme=midnight-purple&border=7B2FBE&background=0D0015&ring=9B59B6&fire=C77DFF&currStreakLabel=E0AAFF)
- 
----
- 
-## 🌌 Projetos em Destaque
- 
-| 🔮 [Controle de Válidade]([https://github.com/gabrielaleonel/vagabot](https://github.com/gabrielaleonel/Controle-de-validade)) | 🔮 [Quadrantes](https://github.com/gabrielaleonel/Quadrantes) |
-|---|---|
-| Acesse o repositório → | Acesse o repositório → |
- 
-## 🧠 Competências
 
-> `Organização` · `Proatividade` · `Comunicação Clara` · `Aprendizado Contínuo` · `Análise de Problemas` · `Atenção a Detalhes` · `Documentação` · `Trabalho em Equipe`
-
-🇧🇷 Português — Nativo &nbsp;&nbsp;|&nbsp;&nbsp; 🇺🇸 Inglês — Intermediário
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gabrielaleonel&theme=midnight-purple&border=b794f6&background=1a1027&ring=b794f6&fire=f0a6ca&currStreakLabel=f0a6ca" />
+</p>
 
 ---
 
 <div align="center">
 
-*"O conhecimento é a única coisa que ninguém pode tirar de você."*
+*"Organizing information was my first job. Now I organize it in the cloud — securely."* ☁️🔐
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=gabrielaleonel.gabrielaleonel&color=7B2FBE)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=gabrielaleonel.gabrielaleonel&color=b794f6)
 
 </div>
