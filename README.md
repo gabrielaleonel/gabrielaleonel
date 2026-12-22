@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Gabriela Oliveira banner" width="100%" />
+  <img src="./assets/banner.png" alt="Gabriela Leonel banner" width="100%" />
 </p>
 
 <!-- ===================== TYPING ANIMATION ===================== -->
@@ -122,22 +122,27 @@ status   : studying... always 🔮
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔮 <a href="https://github.com/gabrielaleonel/Controle-de-validade">Expiration Control</a></h3>
-      <p>An app for homemakers and small grocery stores to register products and keep track of their expiration dates.</p>
-      <img src="https://img.shields.io/badge/TypeScript-2d1b4e?style=flat-square&logo=typescript&logoColor=b794f6" />
-      <img src="https://img.shields.io/badge/Python-2d1b4e?style=flat-square&logo=python&logoColor=b794f6" />
-      <img src="https://img.shields.io/badge/CSS-2d1b4e?style=flat-square&logo=css3&logoColor=b794f6" />
+      <a href="https://github.com/gabrielaleonel/brute-force-medusa-kali"><img src="./assets/project_medusa.jpg" alt="Brute force lab pixel art" width="100%" /></a>
+      <sub><code>PROJECT / 01</code> · <b>CYBERSECURITY LAB</b></sub>
+      <h3>🔐 <a href="https://github.com/gabrielaleonel/brute-force-medusa-kali">Brute Force Lab with Medusa & Kali</a></h3>
+      <p>Hands-on lab simulating Brute Force and Password Spraying attacks with Medusa on Kali Linux against Metasploitable 2 and DVWA, in an isolated environment — with a focus on prevention and mitigation. Santander Cybersecurity Bootcamp (DIO) challenge.</p>
+      <img src="https://img.shields.io/badge/Kali%20Linux-2d1b4e?style=flat-square&logo=kalilinux&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/Medusa-2d1b4e?style=flat-square" />
+      <img src="https://img.shields.io/badge/Nmap-2d1b4e?style=flat-square" />
+      <img src="https://img.shields.io/badge/VirtualBox-2d1b4e?style=flat-square&logo=virtualbox&logoColor=b794f6" />
       <br/><br/>
-      <a href="https://github.com/gabrielaleonel/Controle-de-validade"><img src="https://img.shields.io/badge/View%20repository-b794f6?style=for-the-badge" /></a>
+      <a href="https://github.com/gabrielaleonel/brute-force-medusa-kali"><img src="https://img.shields.io/badge/View%20repository-b794f6?style=for-the-badge" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔮 <a href="https://github.com/gabrielaleonel/Quadrantes">Quadrantes</a></h3>
-      <p>A web page about Brazilian coins.</p>
-      <img src="https://img.shields.io/badge/JavaScript-2d1b4e?style=flat-square&logo=javascript&logoColor=b794f6" />
-      <img src="https://img.shields.io/badge/HTML-2d1b4e?style=flat-square&logo=html5&logoColor=b794f6" />
-      <img src="https://img.shields.io/badge/CSS-2d1b4e?style=flat-square&logo=css3&logoColor=b794f6" />
+      <a href="https://github.com/gabrielaleonel/redes-neurais-xor"><img src="./assets/project_xor.jpg" alt="Neural network pixel art" width="100%" /></a>
+      <sub><code>PROJECT / 02</code> · <b>MACHINE LEARNING</b></sub>
+      <h3>🧠 <a href="https://github.com/gabrielaleonel/redes-neurais-xor">Neural Network — XOR Problem</a></h3>
+      <p>A Multi-Layer Perceptron built from scratch to solve the classic non-linear XOR problem: weight initialization, forward propagation, backpropagation and gradient descent, plus result visualizations.</p>
+      <img src="https://img.shields.io/badge/Python-2d1b4e?style=flat-square&logo=python&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/NumPy-2d1b4e?style=flat-square&logo=numpy&logoColor=b794f6" />
+      <img src="https://img.shields.io/badge/Matplotlib-2d1b4e?style=flat-square" />
       <br/><br/>
-      <a href="https://github.com/gabrielaleonel/Quadrantes"><img src="https://img.shields.io/badge/View%20repository-b794f6?style=for-the-badge" /></a>
+      <a href="https://github.com/gabrielaleonel/redes-neurais-xor"><img src="https://img.shields.io/badge/View%20repository-b794f6?style=for-the-badge" /></a>
     </td>
   </tr>
 </table>
